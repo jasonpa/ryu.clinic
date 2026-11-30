@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Acupuncture Insurance Coverage in BC: MSP, ICBC & Direct Billing"
-description: "Check BC MSP Supplementary Benefits ($23/visit, up to 10/year), $0 user-fee ICBC direct billing, and extended health insurers at Ryu Clinic in Coquitlam."
+title: "Insurance & Direct Billing for Acupuncture"
+description: "Direct billing for extended health insurance (Pacific Blue Cross, Canada Life, Manulife, Sun Life) and $0 user-fee ICBC acupuncture at Ryu Clinic, Coquitlam."
 permalink: /about/insurance-coverage/
 last_modified_at: 2026-11-30
 ---
@@ -10,13 +10,13 @@ last_modified_at: 2026-11-30
 
   <header class="subpage-hero">
     <p class="subpage-eyebrow">Insurance &amp; Billing</p>
-    <h1>Insurance Coverage &amp; Direct Billing for Acupuncture in BC</h1>
-    <p class="subpage-lede">Clear answers on BC MSP Supplementary Benefits, $0 user-fee ICBC claims, and extended health direct billing at Ryu Clinic in Coquitlam.</p>
+    <h1>Insurance Coverage &amp; Direct Billing for Acupuncture</h1>
+    <p class="subpage-lede">Extended health benefits direct billing and $0 user-fee ICBC claims at Ryu Clinic in Coquitlam.</p>
   </header>
 
   <div class="icbc-banner">
     <div>
-      <h3>Direct billing available for ICBC ($0 user fee), most extended health plans, and eligible BC MSP Supplementary Benefits.</h3>
+      <h3>Direct billing available for ICBC ($0 user fee) and most major Canadian extended health benefit plans.</h3>
       <p>Questions about your coverage? Call or WhatsApp 604-469-2000 before your first visit.</p>
     </div>
     <div class="cta-row">
@@ -28,22 +28,6 @@ last_modified_at: 2026-11-30
   <p style="font-family:var(--serif);font-size:15px;color:var(--stone);margin-top:16px;margin-bottom:56px;">
     Korean-speaking care available (<span lang="ko">한국어 진료 가능 · 보험/ICBC 직접청구 안내</span>) · Inside Momentum Therapeutics, Unit #500 – 3056 Glen Dr, Coquitlam
   </p>
-
-  <section id="msp" style="margin-bottom:56px;">
-    <div class="section-head">
-      <p class="section-num">BC MSP</p>
-      <h2 class="section-title">Does BC MSP cover acupuncture?</h2>
-    </div>
-    <p style="font-family:var(--serif);font-size:16px;color:var(--dark-warm);">
-      Standard BC Medical Services Plan (MSP) coverage does not include acupuncture for the general public. However, partial coverage is available if you qualify for <strong>MSP Supplementary Benefits</strong> (income-based eligibility determined by the Province of BC).
-    </p>
-    <ul>
-      <li><strong>Coverage amount:</strong> MSP Supplementary Benefits contributes <strong>$23 per visit</strong>.</li>
-      <li><strong>Annual limit:</strong> Up to <strong>10 combined visits per calendar year</strong> shared across acupuncture, massage therapy, physiotherapy, chiropractic, naturopathy, and non-surgical podiatry.</li>
-      <li><strong>No doctor's referral required:</strong> Bring your BC Services Card / Personal Health Number (PHN) to your first visit.</li>
-      <li><strong>How billing works:</strong> We verify your eligibility and remaining visits, bill MSP directly for the $23 portion, and you pay the remaining balance of the session fee ($140 initial visit / $120 follow-up; see <a href="/about/service-hours-fees/">service hours and fees</a>).</li>
-    </ul>
-  </section>
 
   <section id="icbc" style="margin-bottom:56px;">
     <div class="section-head">
@@ -64,7 +48,7 @@ last_modified_at: 2026-11-30
       <h2 class="section-title">Extended health benefits &amp; direct billing</h2>
     </div>
     <p style="font-family:var(--serif);font-size:16px;color:var(--dark-warm);">
-      Most employer and private extended health plans in BC cover acupuncture performed by a CCHPBC-registered acupuncturist (R.Ac.). Coverage typically ranges from 70% to 100% up to an annual dollar limit per covered person. If you have a household plan, see our <a href="/guides/family-plan-benefits-acupuncture/">family plan acupuncture benefits guide</a>.
+      Most employer and private extended health plans in BC cover acupuncture performed by a CCHPBC-registered acupuncturist (R.Ac.). Coverage typically ranges from 70% to 100% up to an annual dollar limit per covered person (first visit $140 / 60 min, follow-up $120 / 45 min; see <a href="/about/service-hours-fees/">service hours and fees</a>). If you have a household plan, see our <a href="/guides/family-plan-benefits-acupuncture/">family plan acupuncture benefits guide</a>.
     </p>
     <h3 style="font-family:var(--serif);font-weight:500;font-size:20px;color:var(--near-black);margin:28px 0 12px;">Insurers we can direct bill</h3>
     <p style="font-family:var(--serif);font-size:16px;color:var(--dark-warm);">
@@ -109,12 +93,8 @@ last_modified_at: 2026-11-30
     </div>
     <dl class="faq">
       <div class="faq-pair">
-        <dt>Does BC MSP cover acupuncture?</dt>
-        <dd>Standard MSP does not cover acupuncture, but eligible BC residents with MSP Supplementary Benefits receive $23 per visit for up to 10 combined visits per calendar year across acupuncture and other supplementary therapies. Ryu Clinic bills MSP directly and charges the remaining balance.</dd>
-      </div>
-      <div class="faq-pair">
         <dt>Do I need a doctor's referral for acupuncture insurance coverage?</dt>
-        <dd>You do not need a referral to book acupuncture, use BC MSP Supplementary Benefits, or start pre-approved ICBC acupuncture within 12 weeks of a crash. A few private extended health plans require a doctor's note—check your plan booklet to be sure.</dd>
+        <dd>You do not need a referral to book acupuncture or to start pre-approved ICBC acupuncture within 12 weeks of a crash. A small number of private extended health plans require a doctor's note—check your plan booklet to be sure.</dd>
       </div>
       <div class="faq-pair">
         <dt>Does Ryu Clinic charge a user fee for ICBC acupuncture?</dt>
@@ -123,6 +103,10 @@ last_modified_at: 2026-11-30
       <div class="faq-pair">
         <dt>Which extended health insurers do you direct bill?</dt>
         <dd>We direct bill Pacific Blue Cross, Canada Life, Manulife, Sun Life, Green Shield Canada, Desjardins, Industrial Alliance, and other participating TELUS Health eClaims insurers, depending on your individual policy.</dd>
+      </div>
+      <div class="faq-pair">
+        <dt>Does Ryu Clinic process BC MSP claims?</dt>
+        <dd>No. Ryu Clinic at Momentum Therapeutics does not currently process BC MSP claims. We offer direct billing for ICBC ($0 user fee) and most major extended health benefit plans.</dd>
       </div>
     </dl>
   </section>
@@ -138,18 +122,10 @@ last_modified_at: 2026-11-30
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Does BC MSP cover acupuncture?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Standard MSP does not cover acupuncture, but eligible BC residents with MSP Supplementary Benefits receive $23 per visit for up to 10 combined visits per calendar year across acupuncture and other supplementary therapies. Ryu Clinic bills MSP directly and charges the remaining balance."
-      }
-    },
-    {
-      "@type": "Question",
       "name": "Do I need a doctor's referral for acupuncture insurance coverage?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You do not need a referral to book acupuncture, use BC MSP Supplementary Benefits, or start pre-approved ICBC acupuncture within 12 weeks of a crash. A few private extended health plans require a doctor's note—check your plan booklet to be sure."
+        "text": "You do not need a referral to book acupuncture or to start pre-approved ICBC acupuncture within 12 weeks of a crash. A small number of private extended health plans require a doctor's note—check your plan booklet to be sure."
       }
     },
     {
@@ -166,6 +142,14 @@ last_modified_at: 2026-11-30
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "We direct bill Pacific Blue Cross, Canada Life, Manulife, Sun Life, Green Shield Canada, Desjardins, Industrial Alliance, and other participating TELUS Health eClaims insurers, depending on your individual policy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Ryu Clinic process BC MSP claims?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Ryu Clinic at Momentum Therapeutics does not currently process BC MSP claims. We offer direct billing for ICBC ($0 user fee) and most major extended health benefit plans."
       }
     }
   ]
