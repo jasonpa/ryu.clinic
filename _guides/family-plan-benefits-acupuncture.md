@@ -1,13 +1,13 @@
 ---
-last_modified_at: 2026-01-06
+last_modified_at: 2026-11-30
 date: 2025-12-01
-title: "Family Plan Benefits: Acupuncture for the Whole Family"
+title: "Family Health Insurance for Acupuncture: How to Use Your Household Benefits"
 nav_title: "Benefits – Family Plans"
-short_description: "How to use family extended health benefits for acupuncture."
+short_description: "How family extended health plans cover acupuncture in BC, individual limits, and direct billing in Coquitlam."
 permalink: /guides/family-plan-benefits-acupuncture/
-meta_title: "Family Plan Acupuncture Benefits | Coquitlam"
-meta_description: "Learn how to maximize family extended health benefits for acupuncture in Coquitlam."
-description: "Learn how to maximize family extended health benefits for acupuncture in Coquitlam."
+meta_title: "Acupuncture Family Health Insurance Benefits in BC | Ryu Clinic"
+meta_description: "Learn how family extended health plans cover acupuncture in BC—per-person annual limits, direct billing, coordination of benefits & year-end planning."
+description: "Learn how family extended health plans cover acupuncture in BC—per-person annual limits, direct billing, coordination of benefits & year-end planning."
 order: 21
 korean_summary_intro: "가족 단위 보험으로 침 치료를 받는 방법을 설명하는 가이드입니다."
 korean_summary_body: >
@@ -48,12 +48,14 @@ If you have a family extended health plan, each family member typically has thei
 
 ## Booking for families at Ryu Clinic
 
-**Flexible scheduling**: Book multiple family members back-to-back or at the same time (if two practitioners are available).
+**Back-to-back scheduling**: Family members can book back-to-back appointments on Tuesday, Thursday, or Saturday to minimize trips to Glen Drive.
 
-**Insurance coordination**: Ryu Clinic can help track each family member's benefits and ensure claims are submitted correctly.
+**Transparent fees & direct billing**: Initial visits are $140 (about 60 minutes) and follow-up visits are $120 (about 45 minutes). We offer direct billing for most major Canadian insurers (including Pacific Blue Cross, Canada Life, Manulife, Sun Life, Green Shield, and Desjardins) and issue itemized receipts for secondary coverage coordination. See our [insurance coverage and direct billing page](/about/insurance-coverage/) for full details.
 
-**Age-appropriate care**: Treatment is tailored to each person's age, condition, and comfort level.
+**Checking coordination of benefits**: If both spouses have employer extended health plans, your primary plan is billed first, and the remaining balance can typically be submitted to your spouse's plan using your official clinic receipt.
 
-You can book online through JaneApp or call Ryu Clinic to discuss how your family can make the most of your extended health benefits for acupuncture.
+**Age-appropriate care**: Treatment is always tailored to each person's age, health history, and comfort level. *(Note: This guide provides general insurance education; please verify your exact annual maximums, dependent age rules, and any referral requirements in your benefits booklet.)*
+
+Ready to use your family benefits before year-end? [Book online through JaneApp](https://momentum.janeapp.com/locations/glen-drive-momentum-therapeutics-health-care-clinic/book#/staff_member/139), see [Acupuncture in Coquitlam](/coquitlam-acupuncture/), or call/WhatsApp [604-469-2000](tel:604-469-2000).
 
 ---

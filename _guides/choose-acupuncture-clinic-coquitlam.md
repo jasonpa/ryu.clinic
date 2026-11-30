@@ -1,13 +1,13 @@
 ---
-last_modified_at: 2026-01-06
+last_modified_at: 2026-11-30
 date: 2025-12-01
-title: "How to Choose an Acupuncture Clinic in Coquitlam"
+title: "How to Choose an Acupuncture Clinic in Coquitlam: A Patient Checklist"
 nav_title: "Locations – Choose a Clinic in Coquitlam"
-short_description: "Key points to consider when choosing an acupuncture clinic in Coquitlam."
+short_description: "A practical checklist for comparing acupuncture clinics in Coquitlam."
 permalink: /guides/choose-acupuncture-clinic-coquitlam/
-meta_title: "Choosing an Acupuncture Clinic in Coquitlam | Ryu Clinic"
-meta_description: "A practical guide to choosing an acupuncture clinic in Coquitlam, including access, insurance support and treatment approach at Ryu Clinic."
-description: "A practical guide to choosing an acupuncture clinic in Coquitlam, including access, insurance support and treatment approach at Ryu Clinic."
+meta_title: "How to Choose an Acupuncturist in Coquitlam: Checklist | Ryu Clinic"
+meta_description: "A practical patient checklist for comparing CCHPBC-registered acupuncture clinics in Coquitlam—licensing, direct billing, ICBC coverage, and clinic access."
+description: "A practical patient checklist for comparing CCHPBC-registered acupuncture clinics in Coquitlam—licensing, direct billing, ICBC coverage, and clinic access."
 order: 80
 korean_summary_intro: "코퀴틀람에서 침 치료 클리닉을 고를 때 체크할 포인트를 정리한 가이드입니다."
 korean_summary_body: >
@@ -28,11 +28,11 @@ Choosing an acupuncture clinic in Coquitlam can feel overwhelming, especially if
 
 **Accessibility**: If you have mobility issues, check whether the clinic is on the ground floor or has elevator access, and whether the treatment rooms are wheelchair accessible.
 
-**Ryu Clinic at Momentum Therapeutics** in Coquitlam is located at a central, easily accessible location with ample parking and good transit connections, making it convenient for patients from Coquitlam, Port Coquitlam, Port Moody, and surrounding areas.
+**Ryu Clinic at Momentum Therapeutics** (Unit #500 – 3056 Glen Dr, Coquitlam) is across from Coquitlam Centre and near Lafarge Lake-Douglas SkyTrain Station, with nearby Glen Park and street parking, serving patients from Coquitlam, [Port Moody](/port-moody-acupuncture/), Port Coquitlam, and Greater Vancouver.
 
 ## ICBC and extended benefits support
 
-**ICBC claims**: If you're coming in after a car accident, you need a clinic that's experienced with ICBC claims and can handle the billing directly. Ask whether the clinic requires you to pay upfront and submit receipts yourself, or whether they bill ICBC directly.
+**ICBC claims**: If you're coming in after a car accident, you need a clinic that's experienced with ICBC claims and can handle the billing directly. Ask whether the clinic charges a user fee or bills ICBC directly for your 12 pre-approved visits. (See our dedicated [ICBC acupuncture in Coquitlam](/icbc-acupuncture-coquitlam/) page for details on $0 user-fee direct billing at Ryu Clinic.)
 
 **Extended health benefits**: Most acupuncture clinics in Coquitlam accept extended health insurance, but it's worth confirming that your specific plan is accepted. Ask how many sessions your plan covers per year and whether the clinic provides receipts in the format your insurer requires.
 
