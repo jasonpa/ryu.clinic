@@ -7,6 +7,7 @@ short_description: "For people whose pain worsens with weather changes."
 permalink: /guides/seasonal-pain-weather-changes/
 meta_title: "Seasonal Pain & Weather Changes | Coquitlam Acupuncture"
 meta_description: "Learn how acupuncture helps manage pain that worsens with weather changes and seasonal transitions in Coquitlam."
+description: "Learn how acupuncture helps manage pain that worsens with weather changes and seasonal transitions in Coquitlam."
 order: 55
 korean_summary_intro: "날씨 변화에 따라 통증이 악화되는 패턴을 다루는 가이드입니다."
 korean_summary_body: >

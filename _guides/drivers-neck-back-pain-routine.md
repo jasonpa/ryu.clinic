@@ -7,6 +7,7 @@ short_description: "For professional drivers and commuters with neck and back pa
 permalink: /guides/drivers-neck-back-pain-routine/
 meta_title: "Drivers Neck & Back Pain | Coquitlam Acupuncture"
 meta_description: "Learn how acupuncture helps professional drivers and long commuters manage neck and back pain in Coquitlam."
+description: "Learn how acupuncture helps professional drivers and long commuters manage neck and back pain in Coquitlam."
 order: 33
 korean_summary_intro: "장시간 운전하는 분들의 목·허리 통증을 다루는 가이드입니다."
 korean_summary_body: >

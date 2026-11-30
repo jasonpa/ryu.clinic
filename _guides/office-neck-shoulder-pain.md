@@ -7,6 +7,7 @@ short_description: "For office workers with neck and shoulder tension from long 
 permalink: /guides/office-neck-shoulder-pain/
 meta_title: "Office Neck & Shoulder Pain | Coquitlam Acupuncture | Ryu Clinic"
 meta_description: "Learn how acupuncture in Coquitlam can relieve office neck and shoulder pain, plus simple stretches and booking options near you."
+description: "Learn how acupuncture in Coquitlam can relieve office neck and shoulder pain, plus simple stretches and booking options near you."
 order: 30
 korean_summary_intro: "사무직·지식노동자의 목·어깨 통증과 두통을 다루는 가이드입니다."
 korean_summary_body: >

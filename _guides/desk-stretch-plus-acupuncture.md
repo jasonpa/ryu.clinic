@@ -7,6 +7,7 @@ short_description: "Combining simple desk stretches with acupuncture for office 
 permalink: /guides/desk-stretch-plus-acupuncture/
 meta_title: "Desk Stretches & Acupuncture | Coquitlam"
 meta_description: "Learn how to combine desk stretches with acupuncture for better office pain relief in Coquitlam."
+description: "Learn how to combine desk stretches with acupuncture for better office pain relief in Coquitlam."
 order: 31
 korean_summary_intro: "책상 스트레칭과 침 치료를 병행하는 방법을 설명하는 가이드입니다."
 korean_summary_body: >

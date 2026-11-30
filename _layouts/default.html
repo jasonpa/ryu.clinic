@@ -4,6 +4,17 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% if page.noindex %}
+    <meta name="robots" content="noindex, follow">
+    {% endif %}
+
+    {% if page.meta_title and page.meta_title != "" %}
+    <title>{{ page.meta_title | escape }}</title>
+    {% elsif page.title and page.title != site.title %}
+    <title>{{ page.title | escape }} {{ site.title_separator | default: "|" }} {{ site.title | escape }}</title>
+    {% else %}
+    <title>{{ site.title | escape }} {{ site.title_separator | default: "|" }} {{ site.tagline | escape }}</title>
+    {% endif %}
 
     <link rel="stylesheet" href="/assets/css/main.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
@@ -26,7 +37,7 @@
 
     {% include head/custom.html %}
     {% include schema.html %}
-    {% seo %}
+    {% seo title=false %}
 </head>
 
 <body>

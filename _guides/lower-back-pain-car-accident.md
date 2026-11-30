@@ -7,6 +7,7 @@ short_description: "Understanding and treating lower back pain after car acciden
 permalink: /guides/lower-back-pain-car-accident/
 meta_title: "Lower Back Pain After Car Accident | ICBC | Coquitlam"
 meta_description: "Learn how acupuncture treats lower back pain after car accidents with ICBC coverage in Coquitlam."
+description: "Learn how acupuncture treats lower back pain after car accidents with ICBC coverage in Coquitlam."
 order: 13
 korean_summary_intro: "교통사고 후 허리 통증을 다루는 가이드입니다."
 korean_summary_body: >

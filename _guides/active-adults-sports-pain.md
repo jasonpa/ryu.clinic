@@ -7,6 +7,7 @@ short_description: "For active adults dealing with sports-related pain and injur
 permalink: /guides/active-adults-sports-pain/
 meta_title: "Sports Pain & Injury Recovery | Coquitlam Acupuncture | Ryu Clinic"
 meta_description: "Learn how acupuncture helps active adults in Coquitlam recover from sports injuries, reduce pain, and stay active longer."
+description: "Learn how acupuncture helps active adults in Coquitlam recover from sports injuries, reduce pain, and stay active longer."
 order: 41
 korean_summary_intro: "운동·야외활동을 즐기는 성인들의 스포츠 통증과 부상 회복을 다루는 가이드입니다."
 korean_summary_body: >

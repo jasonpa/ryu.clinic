@@ -7,6 +7,7 @@ short_description: "Understanding how extended health benefits cover acupuncture
 permalink: /guides/extended-health-benefits-acupuncture-basics/
 meta_title: "Extended Health Benefits for Acupuncture | Coquitlam"
 meta_description: "Learn how to use your extended health benefits for acupuncture in Coquitlam."
+description: "Learn how to use your extended health benefits for acupuncture in Coquitlam."
 order: 20
 korean_summary_intro: "회사 단체 보험으로 침 치료를 받는 방법을 설명하는 기본 가이드입니다."
 korean_summary_body: >

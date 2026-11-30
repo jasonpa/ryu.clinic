@@ -7,6 +7,7 @@ short_description: "Making the most of your benefits before they reset."
 permalink: /guides/year-end-benefits-health-check/
 meta_title: "Year-End Benefits Health Check | Coquitlam Acupuncture"
 meta_description: "Learn how to maximize your extended health benefits before year-end in Coquitlam."
+description: "Learn how to maximize your extended health benefits before year-end in Coquitlam."
 order: 23
 korean_summary_intro: "연말에 남은 보험 혜택을 활용하는 전략 가이드입니다."
 korean_summary_body: >

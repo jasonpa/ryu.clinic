@@ -7,6 +7,7 @@ short_description: "For women dealing with menstrual pain, sleep issues and fati
 permalink: /guides/womens-health-pms-sleep-fatigue/
 meta_title: "Women's Health & Acupuncture | Coquitlam | Ryu Clinic"
 meta_description: "Explore how acupuncture in Coquitlam can support menstrual pain, sleep and fatigue in a safe, supportive setting."
+description: "Explore how acupuncture in Coquitlam can support menstrual pain, sleep and fatigue in a safe, supportive setting."
 order: 52
 korean_summary_intro: "생리통·PMS·피로·수면 문제가 함께 오는 여성 건강 패턴 가이드입니다."
 korean_summary_body: >

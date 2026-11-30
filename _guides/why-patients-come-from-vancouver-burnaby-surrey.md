@@ -7,6 +7,7 @@ short_description: "What makes patients willing to travel from across the Lower 
 permalink: /guides/why-patients-come-from-vancouver-burnaby-surrey/
 meta_title: "Why Patients Travel to Ryu Clinic | Vancouver, Burnaby, Surrey"
 meta_description: "Learn why patients from Vancouver, Burnaby, and Surrey choose Ryu Clinic in Coquitlam for acupuncture care."
+description: "Learn why patients from Vancouver, Burnaby, and Surrey choose Ryu Clinic in Coquitlam for acupuncture care."
 order: 82
 korean_summary_intro: "Vancouver·Burnaby·Surrey에서 Ryu Clinic을 찾는 이유를 설명하는 가이드입니다."
 korean_summary_body: >

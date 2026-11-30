@@ -7,6 +7,7 @@ short_description: "What to do when your ICBC coverage ends but you still need s
 permalink: /guides/life-after-icbc-coverage/
 meta_title: "After ICBC Coverage Ends | Coquitlam Acupuncture"
 meta_description: "Learn how to continue acupuncture care after ICBC coverage ends using extended health benefits in Coquitlam."
+description: "Learn how to continue acupuncture care after ICBC coverage ends using extended health benefits in Coquitlam."
 order: 17
 korean_summary_intro: "ICBC 보험이 끝난 후에도 치료를 계속하는 방법을 설명하는 가이드입니다."
 korean_summary_body: >

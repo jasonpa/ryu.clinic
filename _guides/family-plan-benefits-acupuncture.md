@@ -7,6 +7,7 @@ short_description: "How to use family extended health benefits for acupuncture."
 permalink: /guides/family-plan-benefits-acupuncture/
 meta_title: "Family Plan Acupuncture Benefits | Coquitlam"
 meta_description: "Learn how to maximize family extended health benefits for acupuncture in Coquitlam."
+description: "Learn how to maximize family extended health benefits for acupuncture in Coquitlam."
 order: 21
 korean_summary_intro: "가족 단위 보험으로 침 치료를 받는 방법을 설명하는 가이드입니다."
 korean_summary_body: >

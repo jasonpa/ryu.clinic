@@ -7,6 +7,7 @@ short_description: "Key points to consider when choosing an acupuncture clinic i
 permalink: /guides/choose-acupuncture-clinic-coquitlam/
 meta_title: "Choosing an Acupuncture Clinic in Coquitlam | Ryu Clinic"
 meta_description: "A practical guide to choosing an acupuncture clinic in Coquitlam, including access, insurance support and treatment approach at Ryu Clinic."
+description: "A practical guide to choosing an acupuncture clinic in Coquitlam, including access, insurance support and treatment approach at Ryu Clinic."
 order: 80
 korean_summary_intro: "코퀴틀람에서 침 치료 클리닉을 고를 때 체크할 포인트를 정리한 가이드입니다."
 korean_summary_body: >

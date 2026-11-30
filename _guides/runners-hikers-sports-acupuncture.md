@@ -7,6 +7,7 @@ short_description: "For runners and hikers dealing with overuse injuries."
 permalink: /guides/runners-hikers-sports-acupuncture/
 meta_title: "Runners & Hikers Acupuncture | Coquitlam | Ryu Clinic"
 meta_description: "Learn how acupuncture helps runners and hikers prevent and recover from injuries in Coquitlam."
+description: "Learn how acupuncture helps runners and hikers prevent and recover from injuries in Coquitlam."
 order: 42
 korean_summary_intro: "러너와 하이커를 위한 스포츠 침 치료 가이드입니다."
 korean_summary_body: >
