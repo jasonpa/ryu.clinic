@@ -1,13 +1,13 @@
 ---
-last_modified_at: 2026-01-06
+last_modified_at: 2026-11-30
 date: 2025-12-01
-title: "Chronic Headaches and Migraines: Another Option Beyond Medication"
+title: "Acupuncture for Chronic Headaches and Migraines: Evidence-Informed Care"
 nav_title: "Symptoms – Headaches & Migraines"
-short_description: "For people living with recurring headaches or migraines."
+short_description: "How acupuncture may help recurring headaches and migraines, when to see a doctor first, and what to expect in Coquitlam."
 permalink: /guides/chronic-headache-migraine-acupuncture/
-meta_title: "Chronic Headaches & Migraines | Coquitlam Acupuncture | Ryu Clinic"
-meta_description: "Explore how acupuncture in Coquitlam may help chronic headaches and migraines as part of a broader care plan."
-description: "Explore how acupuncture in Coquitlam may help chronic headaches and migraines as part of a broader care plan."
+meta_title: "Acupuncture for Migraines & Headaches | Coquitlam & Greater Vancouver"
+meta_description: "Looking for acupuncture for migraines or chronic headaches near Vancouver? Learn how CCHPBC-registered care in Coquitlam addresses triggers, tension & relief."
+description: "Looking for acupuncture for migraines or chronic headaches near Vancouver? Learn how CCHPBC-registered care in Coquitlam addresses triggers, tension & relief."
 order: 50
 korean_summary_intro: "만성 두통·편두통이 반복되는 분들을 위한 가이드입니다."
 korean_summary_body: >
@@ -106,8 +106,72 @@ Managing chronic headaches and migraines usually requires a multi-faceted approa
 
 **Consider medication when needed**: Acupuncture doesn't have to replace medication—it can work alongside it. Many people find that with regular acupuncture, they're able to reduce their reliance on pain medication over time.
 
-**Be patient**: Headache patterns that have been building for months or years won't resolve overnight. Most people need a series of acupuncture sessions—typically six to twelve—to see significant, lasting improvement. Sessions are usually scheduled weekly at first, then spaced out as symptoms improve.
+**Be patient**: Headache patterns that have been building for months or years won't resolve overnight. Most people evaluate response over an initial series of **4 to 6 weekly sessions** (sometimes extending to 6 to 12 sessions for long-standing patterns), then space visits out as frequency and intensity improve.
 
-If you're ready to explore acupuncture for chronic headaches or migraines in Coquitlam, Ryu Clinic is here to help. You can book online through JaneApp or call to discuss your situation. Your first visit will include a detailed conversation about your headache history, triggers, and overall health, followed by a personalized treatment plan designed to reduce the frequency and intensity of your headaches and help you reclaim your life.
+*Note: This guide is for general educational purposes and does not replace an individualized medical diagnosis or treatment plan from your physician or neurologist.*
+
+## What to expect at Ryu Clinic in Coquitlam
+
+Ryu Clinic operates inside Momentum Therapeutics at **Unit #500 – 3056 Glen Dr, Coquitlam** (across from Coquitlam Centre and near Lafarge Lake–Douglas SkyTrain Station), serving patients from Coquitlam, [Port Moody](/port-moody-acupuncture/), Burnaby, and Greater Vancouver.
+
+- **Practitioner**: Jiman Ryu, R.Ac., R.TCM.P. (registered with CCHPBC, 13+ years of clinical experience; Korean-language care available / 한국어 진료 가능).
+- **First visit (~60 minutes, $140)**: Detailed headache history, trigger and neck/posture assessment, tongue and pulse evaluation, and same-day acupuncture treatment. Follow-up visits are about 45 minutes ($120).
+- **Insurance & ICBC**: Direct billing is available for most major Canadian extended health plans ([see insurance coverage](/about/insurance-coverage/)). If your headaches began after a motor vehicle accident, see [ICBC acupuncture in Coquitlam](/icbc-acupuncture-coquitlam/) ($0 user fee for pre-approved visits).
+- **Book or ask a question**: [Book a first visit online](https://momentum.janeapp.com/locations/glen-drive-momentum-therapeutics-health-care-clinic/book#/staff_member/139), see [Acupuncture in Coquitlam](/coquitlam-acupuncture/), or call/WhatsApp [604-469-2000](tel:604-469-2000).
+
+## Frequently asked questions
+
+**How many acupuncture sessions are typically needed for migraines or tension headaches?**
+Response varies by headache type and duration. Many patients start with weekly sessions for 4 to 6 weeks to track changes in headache frequency, severity, and recovery time before deciding on a maintenance schedule.
+
+**Can I receive acupuncture while taking migraine medication?**
+Yes. Acupuncture is commonly used as a complementary option alongside preventive or acute migraine medications prescribed by your doctor. Never stop or change prescription medication without consulting your prescribing physician.
+
+**Does extended health insurance cover acupuncture for headaches in BC?**
+Most extended health benefit plans in BC cover treatment by a CCHPBC-registered acupuncturist (R.Ac.). Ryu Clinic offers direct billing for most major insurers—check our [insurance coverage page](/about/insurance-coverage/) for details.
+
+**What if my headaches started after a car accident?**
+Post-accident headaches and whiplash-associated cervicogenic headaches may be covered under ICBC Enhanced Care (12 pre-approved acupuncture visits within 12 weeks, no referral needed, $0 user fee at Ryu Clinic). If your headache is sudden, severe, or follows a head impact, seek medical assessment first.
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How many acupuncture sessions are typically needed for migraines or tension headaches?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Response varies by headache type and duration. Many patients start with weekly sessions for 4 to 6 weeks to track changes in headache frequency, severity, and recovery time before deciding on a maintenance schedule."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I receive acupuncture while taking migraine medication?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Acupuncture is commonly used as a complementary option alongside preventive or acute migraine medications prescribed by your doctor. Never stop or change prescription medication without consulting your prescribing physician."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does extended health insurance cover acupuncture for headaches in BC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most extended health benefit plans in BC cover treatment by a CCHPBC-registered acupuncturist (R.Ac.). Ryu Clinic offers direct billing for most major insurers in Coquitlam, BC."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my headaches started after a car accident?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Post-accident headaches and whiplash-associated cervicogenic headaches may be covered under ICBC Enhanced Care (12 pre-approved acupuncture visits within 12 weeks, no referral needed, $0 user fee at Ryu Clinic). If your headache is sudden, severe, or follows a head impact, seek medical assessment first."
+      }
+    }
+  ]
+}
+</script>
 
 ---

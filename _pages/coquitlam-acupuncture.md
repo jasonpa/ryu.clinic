@@ -80,9 +80,17 @@ last_modified_at: 2026-11-09
       <p class="section-num">Who it's for</p>
       <h2 class="section-title">Who this first visit is for</h2>
     </div>
-    <p style="font-family:var(--serif);font-size:16px;color:var(--dark-warm);margin:0;">
-      This first visit is for adults who are new to acupuncture, or new to this clinic. People often come to talk about pain, sleep, digestion, stress, or menstrual concerns.
+    <p style="font-family:var(--serif);font-size:16px;color:var(--dark-warm);">
+      This first visit is for adults who are new to acupuncture, or new to this clinic. People commonly book to discuss:
     </p>
+    <ul>
+      <li><a href="/guides/chronic-pain-natural-relief/">Chronic neck, shoulder, and lower back pain</a> and <a href="/guides/office-neck-shoulder-pain/">desk-related tension</a></li>
+      <li><a href="/guides/chronic-headache-migraine-acupuncture/">Chronic headaches and migraines</a></li>
+      <li><a href="/icbc-acupuncture-coquitlam/">ICBC car accident recovery</a> and <a href="/guides/whiplash-neck-pain-headache/">whiplash-related symptoms</a></li>
+      <li><a href="/guides/active-adults-sports-pain/">Sports injuries and overuse strain</a></li>
+      <li><a href="/guides/stress-digestion-acupuncture/">Stress, sleep disruption, and digestive concerns</a></li>
+      <li><a href="/guides/tingling-hands-arms-acupuncture/">Hand and arm numbness or tingling</a> (following appropriate medical evaluation)</li>
+    </ul>
   </section>
 
   <section style="margin-bottom:56px;">
@@ -91,7 +99,7 @@ last_modified_at: 2026-11-09
       <h2 class="section-title">Jiman Ryu, R.Ac, R.TCM.P.</h2>
     </div>
     <p style="font-family:var(--serif);font-size:16px;color:var(--dark-warm);">
-      Jiman Ryu, R.Ac, R.TCM.P., practises at Ryu Clinic inside Momentum Therapeutics in Coquitlam. Read more <a href="/about/">about Jiman Ryu</a>.
+      Jiman Ryu, R.Ac, R.TCM.P. (registered with the College of Complementary Health Professionals of BC, CCHPBC), practises at Ryu Clinic inside Momentum Therapeutics in Coquitlam with over 13 years of clinical experience. Read more <a href="/about/">about Jiman Ryu</a>.
     </p>
     <p class="korean-text" lang="ko" style="font-family:var(--serif);font-size:15px;color:var(--stone);margin:16px 0 0;">
       코퀴틀람 Momentum Therapeutics 안에서 진료하는 류한의원입니다. 초진은 약 60분, 비용은 $140이며 한국어 진료가 가능합니다. ICBC 교통사고 치료는 <a href="/icbc-acupuncture-coquitlam/">전용 페이지</a>를 참고해 주세요.

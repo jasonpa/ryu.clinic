@@ -1,13 +1,13 @@
 ---
-last_modified_at: 2026-01-06
+last_modified_at: 2026-11-30
 date: 2025-12-01
 title: "Tingling Hands and Arms: When to Consider Acupuncture"
 nav_title: "Symptoms – Tingling Hands/Arms"
 short_description: "For people experiencing numbness or tingling in hands and arms."
 permalink: /guides/tingling-hands-arms-acupuncture/
-meta_title: "Tingling Hands & Arms | Coquitlam Acupuncture"
-meta_description: "Learn how acupuncture helps carpal tunnel, nerve compression, and tingling in hands and arms in Coquitlam."
-description: "Learn how acupuncture helps carpal tunnel, nerve compression, and tingling in hands and arms in Coquitlam."
+meta_title: "Acupuncture for Hand Numbness & Tingling | Causes & Care | Ryu Clinic"
+meta_description: "Experiencing numbness or tingling in your hands? Learn common causes (carpal tunnel, neck nerve irritation), red flags & how acupuncture may support care."
+description: "Experiencing numbness or tingling in your hands? Learn common causes (carpal tunnel, neck nerve irritation), red flags & how acupuncture may support care."
 order: 56
 korean_summary_intro: "손·팔 저림과 무감각을 다루는 가이드입니다."
 korean_summary_body: >
