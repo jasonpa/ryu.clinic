@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Acupuncture Near Port Moody | Serving Tri-Cities"
-description: "Looking for acupuncture near Port Moody? Formerly in Port Moody for 7 years, Ryu Clinic is now 8 min away on Glen Dr, Coquitlam. $140 first visit, ICBC $0."
+description: "Looking for acupuncture near Port Moody? Ryu Clinic practises 8–10 min away on Glen Dr, Coquitlam. $140 60-min first visit, $0 user-fee ICBC direct billing."
 permalink: /port-moody-acupuncture/
 last_modified_at: 2026-11-30
 ---
@@ -11,7 +11,7 @@ last_modified_at: 2026-11-30
   <header class="subpage-hero">
     <p class="subpage-eyebrow">Port Moody &amp; Tri-Cities</p>
     <h1>Acupuncture &amp; Herbal Medicine Serving Port Moody</h1>
-    <p class="subpage-lede">Formerly located in Port Moody for 7 years, Ryu Clinic now practises 8 minutes away on Glen Drive in Coquitlam—continuing care for Port Moody and Tri-Cities patients.</p>
+    <p class="subpage-lede">Evidence-informed acupuncture and herbal medicine for Port Moody and Tri-Cities patients—about 8–10 minutes east of Port Moody on Glen Drive in Coquitlam.</p>
   </header>
 
   <div class="icbc-banner">
@@ -38,7 +38,7 @@ last_modified_at: 2026-11-30
       <h2 class="section-title">From Port Moody to Glen Drive in about 8–10 minutes</h2>
     </div>
     <p style="font-family:var(--serif);font-size:16px;color:var(--dark-warm);">
-      After seven years of practising in Port Moody, Jiman Ryu, R.Ac., R.TCM.P., relocated Ryu Clinic in June 2025 to <strong>Momentum Therapeutics (Unit #500 – 3056 Glen Dr, Coquitlam, BC V3B 0V1)</strong>, directly across from Coquitlam Centre. We do not maintain a separate Port Moody office—all appointments take place at our Coquitlam clinic.
+      Ryu Clinic practises inside <strong>Momentum Therapeutics (Unit #500 – 3056 Glen Dr, Coquitlam, BC V3B 0V1)</strong>, directly across from Coquitlam Centre. We operate one clinic in Coquitlam and welcome patients from across Port Moody, Port Coquitlam, and the Tri-Cities.
     </p>
     <ul>
       <li><strong>Driving from Newport Village / Suter Brook / Inlet Centre:</strong> About 7–10 minutes east via Guildford Way or Barnet Highway / Lougheed Highway to Glen Drive.</li>
@@ -71,7 +71,7 @@ last_modified_at: 2026-11-30
       <h2 class="section-title">Transparent fees and direct billing</h2>
     </div>
     <p style="font-family:var(--serif);font-size:16px;color:var(--dark-warm);">
-      Your first visit is <strong>$140</strong> (about 60 minutes, including full intake, assessment, and same-day treatment) and follow-up visits are <strong>$120</strong> (about 45 minutes). We offer direct billing for most major Canadian extended health insurers (including Pacific Blue Cross, Canada Life, Manulife, Sun Life, Green Shield, and Desjardins), eligible BC MSP Supplementary Benefits ($23/visit), and <strong>$0 user-fee ICBC direct billing</strong>.
+      Your first visit is <strong>$140</strong> (about 60 minutes, including full intake, assessment, and same-day treatment) and follow-up visits are <strong>$120</strong> (about 45 minutes). We offer direct billing for most major Canadian extended health insurers (including Pacific Blue Cross, Canada Life, Manulife, Sun Life, Green Shield, and Desjardins) and <strong>$0 user-fee ICBC direct billing</strong>.
     </p>
     <p style="font-family:var(--serif);font-size:16px;color:var(--dark-warm);margin:0;">
       See <a href="/about/insurance-coverage/">insurance coverage details</a> or our main <a href="/coquitlam-acupuncture/">Coquitlam acupuncture page</a>.
@@ -87,7 +87,7 @@ last_modified_at: 2026-11-30
       Registered with the College of Complementary Health Professionals of BC (CCHPBC) with over 13 years of clinical experience. Practising inside Momentum Therapeutics makes it easy to coordinate acupuncture alongside physiotherapy, massage therapy, or chiropractic care when helpful. Read more <a href="/about/">about Jiman Ryu</a>.
     </p>
     <p class="korean-text" lang="ko" style="font-family:var(--serif);font-size:15px;color:var(--stone);margin:16px 0 0;">
-      포트무디에서 7년간 진료해 온 류한의원(Ryu Clinic)이 현재 포트무디에서 차로 약 8분 거리인 코퀴틀람 Glen Dr(Momentum Therapeutics 내)에서 진료를 이어가고 있습니다. 초진 60분 $140, ICBC 교통사고 침치료 본인부담금 $0 직접청구, 한국어 진료 및 예약 문의(604-469-2000)가 가능합니다.
+      포트무디에서 차로 약 8–10분 거리인 코퀴틀람 Glen Dr(Momentum Therapeutics 내)에서 진료하는 류한의원(Ryu Clinic)입니다. 초진 60분 $140, ICBC 교통사고 침치료 본인부담금 $0 직접청구, 한국어 진료 및 예약 문의(604-469-2000)가 가능합니다.
     </p>
   </section>
 
@@ -98,8 +98,8 @@ last_modified_at: 2026-11-30
     </div>
     <dl class="faq">
       <div class="faq-pair">
-        <dt>Is Ryu Clinic still located in Port Moody?</dt>
-        <dd>After seven years in Port Moody, Ryu Clinic relocated in June 2025 to Momentum Therapeutics at Unit #500 – 3056 Glen Dr, Coquitlam—about 8 minutes east of Newport Village and Suter Brook, across from Coquitlam Centre.</dd>
+        <dt>Where is Ryu Clinic located relative to Port Moody?</dt>
+        <dd>Ryu Clinic practises inside Momentum Therapeutics at Unit #500 – 3056 Glen Dr, Coquitlam—about 8–10 minutes east of Newport Village and Suter Brook, across from Coquitlam Centre. We operate one clinic in Coquitlam serving Port Moody and Tri-Cities patients.</dd>
       </div>
       <div class="faq-pair">
         <dt>How do I get to the clinic from Port Moody by transit or car?</dt>
@@ -127,10 +127,10 @@ last_modified_at: 2026-11-30
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is Ryu Clinic still located in Port Moody?",
+      "name": "Where is Ryu Clinic located relative to Port Moody?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "After seven years in Port Moody, Ryu Clinic relocated in June 2025 to Momentum Therapeutics at Unit #500 – 3056 Glen Dr, Coquitlam—about 8 minutes east of Newport Village and Suter Brook, across from Coquitlam Centre."
+        "text": "Ryu Clinic practises inside Momentum Therapeutics at Unit #500 – 3056 Glen Dr, Coquitlam—about 8–10 minutes east of Newport Village and Suter Brook, across from Coquitlam Centre. We operate one clinic in Coquitlam serving Port Moody and Tri-Cities patients."
       }
     },
     {

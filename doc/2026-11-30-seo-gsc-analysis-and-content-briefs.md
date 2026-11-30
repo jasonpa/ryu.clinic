@@ -7,7 +7,9 @@
   1. **ICBC 침치료 본인부담금(User Fee)**: **`$0`** (사전승인 12회 추가 본인부담금 없음)
   2. **난임·IVF 침치료**: 현재 **적극 프로모션 대상 아님** → 전용 프로모션 페이지 제작 보류
   3. **공식 대표 전화번호(NAP)**: **`604-469-2000`** 으로 통일
-  4. **최신 `origin/master` 동기화 확인 (PR #3~#10 반영 완료 항목)**:
+  4. **BC MSP 클레임**: Momentum Therapeutics 합류 이후 **현재 MSP 클레임 미지원** → 보험 페이지에서 MSP 직접청구 안내 제외(미지원 안내만 명확히 표기)
+  5. **포트무디 페이지 톤**: `"포트무디에서 7년간"` 등 과거 연수 강조 문구 제외, 코퀴틀람 Glen Dr 접근성(차량 8–10분, 스카이트레인 2–3정거장) 중심으로 간결하게 구성
+  6. **최신 `origin/master` 동기화 확인 (PR #3~#10 반영 완료 항목)**:
      - `/icbc-acupuncture-coquitlam/` 허브(`last_modified_at: 2026-11-27`, `$0`, 12회, `FAQPage` JSON-LD) 및 구 ICBC 4개 URL의 Cloudflare 301 리디렉션 이미 라이브 배포 완료
      - `/coquitlam-acupuncture/` 초진 안내(`$140`/60분, 재진 `$120`/45분, `_data/hours.yml` 화 10–6 / 목 11–7 / 토 10–5, Glen Park·인근 노상주차) 이미 개편 완료
      - `sitemap.xml`의 `site.guides` 포함 및 `_layouts/default.html`의 `hreflang`/`lang` 이미 반영 완료
