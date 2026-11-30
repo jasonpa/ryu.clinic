@@ -7,6 +7,7 @@ short_description: "For people living with recurring headaches or migraines."
 permalink: /guides/chronic-headache-migraine-acupuncture/
 meta_title: "Chronic Headaches & Migraines | Coquitlam Acupuncture | Ryu Clinic"
 meta_description: "Explore how acupuncture in Coquitlam may help chronic headaches and migraines as part of a broader care plan."
+description: "Explore how acupuncture in Coquitlam may help chronic headaches and migraines as part of a broader care plan."
 order: 50
 korean_summary_intro: "만성 두통·편두통이 반복되는 분들을 위한 가이드입니다."
 korean_summary_body: >

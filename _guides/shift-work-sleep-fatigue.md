@@ -7,6 +7,7 @@ short_description: "For shift workers dealing with sleep disruption and fatigue.
 permalink: /guides/shift-work-sleep-fatigue/
 meta_title: "Shift Work Sleep & Fatigue | Coquitlam Acupuncture"
 meta_description: "Learn how acupuncture helps shift workers manage sleep disruption, fatigue, and health issues in Coquitlam."
+description: "Learn how acupuncture helps shift workers manage sleep disruption, fatigue, and health issues in Coquitlam."
 order: 32
 korean_summary_intro: "교대 근무자의 수면 장애와 피로를 다루는 가이드입니다."
 korean_summary_body: >

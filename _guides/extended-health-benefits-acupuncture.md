@@ -7,6 +7,7 @@ short_description: "A clear overview of how to use your extended health benefits
 permalink: /guides/extended-health-benefits-acupuncture/
 meta_title: "Extended Health Benefits for Acupuncture | Coquitlam | Ryu Clinic"
 meta_description: "Discover how to use extended health benefits for acupuncture in Coquitlam, and plan a smarter routine for pain and stress management."
+description: "Discover how to use extended health benefits for acupuncture in Coquitlam, and plan a smarter routine for pain and stress management."
 order: 20
 korean_summary_intro: "extended health benefits를 침 치료에 어떻게 활용할지 알고 싶을 때 보는 가이드입니다."
 korean_summary_body: >

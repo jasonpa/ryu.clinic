@@ -7,6 +7,7 @@ short_description: "Understanding and treating whiplash-related neck pain and he
 permalink: /guides/whiplash-neck-pain-headache/
 meta_title: "Whiplash & Neck Pain After Car Accident | ICBC | Coquitlam"
 meta_description: "Learn how acupuncture treats whiplash, neck pain and headaches after car accidents with ICBC coverage in Coquitlam."
+description: "Learn how acupuncture treats whiplash, neck pain and headaches after car accidents with ICBC coverage in Coquitlam."
 order: 12
 korean_summary_intro: "교통사고 후 편타성 손상(whiplash)으로 인한 목 통증과 두통을 다루는 가이드입니다."
 korean_summary_body: >

@@ -7,6 +7,7 @@ short_description: "Help deciding whether acupuncture is a good fit for your sit
 permalink: /guides/should-i-book-acupuncture/
 meta_title: "Should I Try Acupuncture? | Coquitlam | Ryu Clinic"
 meta_description: "Decide if acupuncture is right for you with this practical guide for Coquitlam residents."
+description: "Decide if acupuncture is right for you with this practical guide for Coquitlam residents."
 order: 72
 korean_summary_intro: "침 치료가 나에게 맞는지 판단하는 데 도움을 주는 가이드입니다."
 korean_summary_body: >

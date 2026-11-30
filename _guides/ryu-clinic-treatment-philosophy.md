@@ -7,6 +7,7 @@ short_description: "How Ryu Clinic thinks about pain, function and quality of li
 permalink: /guides/ryu-clinic-treatment-philosophy/
 meta_title: "Ryu Clinic Treatment Philosophy | Coquitlam Acupuncture | Ryu Clinic"
 meta_description: "Learn how Ryu Clinic in Coquitlam approaches pain, function and quality of life with acupuncture and collaborative care."
+description: "Learn how Ryu Clinic in Coquitlam approaches pain, function and quality of life with acupuncture and collaborative care."
 order: 70
 korean_summary_intro: "Ryu Clinic이 통증·기능·삶의 질을 어떻게 바라보는지 설명하는 철학 가이드입니다."
 korean_summary_body: >

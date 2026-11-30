@@ -7,6 +7,7 @@ short_description: "Step-by-step overview of what happens during your first acup
 permalink: /guides/first-visit-experience-ryu-clinic/
 meta_title: "First Visit at Ryu Clinic | Coquitlam Acupuncture | Ryu Clinic"
 meta_description: "Walk through your first acupuncture visit at Ryu Clinic in Coquitlam so you know exactly what to expect."
+description: "Walk through your first acupuncture visit at Ryu Clinic in Coquitlam so you know exactly what to expect."
 order: 71
 korean_summary_intro: "Ryu Clinic 첫 방문이 어떻게 진행되는지 궁금할 때 읽는 가이드입니다."
 korean_summary_body: >

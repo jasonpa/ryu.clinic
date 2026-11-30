@@ -7,6 +7,7 @@ short_description: "Practical information about location, parking, transit, and 
 permalink: /guides/locations-access-booking-guides/
 meta_title: "Location & Booking | Coquitlam | Ryu Clinic"
 meta_description: "Find Ryu Clinic in Coquitlam, get directions, parking info, and learn how to book your first appointment."
+description: "Find Ryu Clinic in Coquitlam, get directions, parking info, and learn how to book your first appointment."
 order: 81
 korean_summary_intro: "Ryu Clinic 코퀴틀람 지점의 위치·교통·주차·예약 방법을 정리한 가이드입니다."
 korean_summary_body: >

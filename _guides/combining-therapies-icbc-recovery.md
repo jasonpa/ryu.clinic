@@ -7,6 +7,7 @@ short_description: "How to combine acupuncture with physiotherapy, chiropractic 
 permalink: /guides/combining-therapies-icbc-recovery/
 meta_title: "Combining Therapies for ICBC Recovery | Coquitlam | Ryu Clinic"
 meta_description: "Learn how to combine acupuncture with physiotherapy, chiropractic and massage for ICBC recovery in Coquitlam and coordinate your care at Ryu Clinic."
+description: "Learn how to combine acupuncture with physiotherapy, chiropractic and massage for ICBC recovery in Coquitlam and coordinate your care at Ryu Clinic."
 order: 15
 korean_summary_intro: "물리치료·카이로·마사지와 침 치료를 함께 받을 때 참고할 수 있는 가이드입니다."
 korean_summary_body: >

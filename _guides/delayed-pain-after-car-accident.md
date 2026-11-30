@@ -7,6 +7,7 @@ short_description: "Understanding why pain can appear days or weeks after a car 
 permalink: /guides/delayed-pain-after-car-accident/
 meta_title: "Delayed Pain After Car Accident | ICBC Acupuncture | Coquitlam"
 meta_description: "Learn why pain appears days or weeks after a car accident and how acupuncture can help with ICBC recovery in Coquitlam."
+description: "Learn why pain appears days or weeks after a car accident and how acupuncture can help with ICBC recovery in Coquitlam."
 order: 11
 korean_summary_intro: "교통사고 후 며칠~몇 주 지나서 통증이 나타나는 이유를 설명하는 가이드입니다."
 korean_summary_body: >

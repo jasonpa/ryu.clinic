@@ -7,6 +7,7 @@ short_description: "For people dealing with stress-related digestive issues."
 permalink: /guides/stress-digestion-acupuncture/
 meta_title: "Stress & Digestion | Coquitlam Acupuncture | Ryu Clinic"
 meta_description: "Learn how acupuncture in Coquitlam can help when stress and digestive issues are affecting each other."
+description: "Learn how acupuncture in Coquitlam can help when stress and digestive issues are affecting each other."
 order: 53
 korean_summary_intro: "스트레스와 소화 문제가 서로 얽혀 있을 때 참고할 수 있는 가이드입니다."
 korean_summary_body: >

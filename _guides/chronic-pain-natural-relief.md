@@ -7,6 +7,7 @@ short_description: "For people living with ongoing pain seeking natural, drug-fr
 permalink: /guides/chronic-pain-natural-relief/
 meta_title: "Chronic Pain Management | Natural Pain Relief | Coquitlam Acupuncture"
 meta_description: "Discover how acupuncture offers natural, lasting relief for chronic pain including back pain, arthritis, fibromyalgia, and nerve pain in Coquitlam."
+description: "Discover how acupuncture offers natural, lasting relief for chronic pain including back pain, arthritis, fibromyalgia, and nerve pain in Coquitlam."
 order: 51
 korean_summary_intro: "3개월 이상 지속되는 만성 통증을 자연스럽고 약물 없이 관리하는 방법을 다룬 가이드입니다."
 korean_summary_body: >

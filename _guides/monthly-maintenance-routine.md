@@ -7,6 +7,7 @@ short_description: "Using acupuncture for ongoing maintenance and prevention."
 permalink: /guides/monthly-maintenance-routine/
 meta_title: "Monthly Maintenance Acupuncture | Coquitlam"
 meta_description: "Learn how regular maintenance acupuncture prevents pain and supports long-term health in Coquitlam."
+description: "Learn how regular maintenance acupuncture prevents pain and supports long-term health in Coquitlam."
 order: 22
 korean_summary_intro: "정기적인 유지 관리 침 치료의 이점을 설명하는 가이드입니다."
 korean_summary_body: >

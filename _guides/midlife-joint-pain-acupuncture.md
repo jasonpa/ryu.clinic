@@ -7,6 +7,7 @@ short_description: "For people in their 40s-60s dealing with joint pain and stif
 permalink: /guides/midlife-joint-pain-acupuncture/
 meta_title: "Midlife Joint Pain & Acupuncture | Coquitlam | Ryu Clinic"
 meta_description: "Learn how acupuncture helps manage joint pain, arthritis, and age-related stiffness in Coquitlam."
+description: "Learn how acupuncture helps manage joint pain, arthritis, and age-related stiffness in Coquitlam."
 order: 54
 korean_summary_intro: "40-60대의 관절 통증과 뻣뻣함을 다루는 가이드입니다."
 korean_summary_body: >
