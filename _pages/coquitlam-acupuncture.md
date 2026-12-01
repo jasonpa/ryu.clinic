@@ -1,9 +1,9 @@
 ---
 layout: default
 title: "Acupuncture Coquitlam: $140, 60-Min First Visit"
-description: "First visit in Coquitlam is 60 minutes and $140. No referral. Direct billing to most insurers. Tue 10am–6pm, Thu 11am–7pm, Sat 10am–5pm. Call 604-469-2000."
+description: "First visit in Coquitlam is 60 minutes and $140. No referral. Direct billing to most insurers. Tue & Thu 10:30am–7pm, Sat 10am–5pm. Call 604-469-2000."
 permalink: /coquitlam-acupuncture/
-last_modified_at: 2026-11-09
+last_modified_at: 2026-12-01
 ---
 
 <div class="page">
