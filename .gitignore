@@ -14,3 +14,16 @@ dist/
 .omx/
 *.png
 *.jpeg
+.gstack/
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
+
+# Internal strategy/analysis docs: kept locally, never published (public repo).
+/doc/
+
+# Local AI-tooling/editor files: not part of the site.
+.mcp.json
+.claude/
+.ignore
+CLAUDE.md

@@ -70,7 +70,6 @@ exclude:
   - node_modules
   - package.json
   - package-lock.json
-  - tailwind.config.js
   - postcss.config.js
   - Gemfile
   - Gemfile.lock
@@ -205,11 +204,6 @@ facebook:
 og_image                 : "/assets/images/LOGO-Final-Small.png" # Open Graph/Twitter default site image
 image                    : "/assets/images/LOGO-Final-Small.png" # read by jekyll-seo-tag for og:image/twitter:image
 
-instagram:
-  accessToken: ENV_INSTAGRAM_TOKEN
-  clientId: ENV_INSTAGRAM_CLIENT_ID
-  userId: ryu.clinic
-
 # Analytics
 #
 analytics:
@@ -220,15 +214,7 @@ analytics:
 
 # Google Analytics
 google_analytics:   G-TF9TS8YTKR # Google analytics code, get your code here https://www.google.com/analytics/
-google_maps_api_key: ENV_GOOGLE_MAPS_API_KEY # Google maps API key, get your key here: https://developers.google.com/maps/documentation/javascript/get-api-key
 google_place_id: ChIJQwnIMyx5hlQRGFXZSl1rBA4 #Find placeID @: https://developers.google.com/places/place-id
-
-# Jekyll Maps https://ayastreb.me/jekyll-maps/
-maps:
-    google:
-      api_key: ENV_GOOGLE_MAPS_API_KEY
-      marker_cluster:
-        # enabled: false
 
 # Site Varification
 google_site_verification: 2z0vgw15ccv3kth2q85z1qi7supbo9
