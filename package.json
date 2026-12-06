@@ -1,7 +1,7 @@
 {
-  "name": "jasonpa.github.io",
+  "name": "ryu.clinic",
   "version": "1.0.0",
-  "description": "Click [**Use this template**](https://github.com/mmistakes/mm-github-pages-starter/generate) button above for the quickest method of getting started with the [Minimal Mistakes Jekyll theme](https://github.com/mmistakes/minimal-mistakes).",
+  "description": "Website for Ryu Clinic, built with Jekyll and Tailwind CSS.",
   "main": "index.js",
   "directories": {
     "doc": "doc"
@@ -13,16 +13,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/jasonpa/jasonpa.github.io.git"
+    "url": "git+https://github.com/jasonpa/ryu.clinic.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/jasonpa/jasonpa.github.io/issues"
+    "url": "https://github.com/jasonpa/ryu.clinic/issues"
   },
-  "homepage": "https://github.com/jasonpa/jasonpa.github.io#readme",
+  "homepage": "https://github.com/jasonpa/ryu.clinic#readme",
   "devDependencies": {
     "@tailwindcss/postcss": "^4.1.18",
     "@tailwindcss/typography": "^0.5.19",
