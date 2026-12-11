@@ -65,6 +65,22 @@ permalink: /about/
         </p>
       </section>
 
+      <!-- Who we are -->
+      <section id="who-we-are" style="margin-bottom:56px;">
+        <div class="section-head">
+          <p class="section-num">Who We Are</p>
+          <h2 class="section-title">Ryu Clinic at a glance.</h2>
+        </div>
+        <ul style="font-family:var(--serif);font-size:16px;line-height:1.7;color:var(--dark-warm);">
+          <li><strong>One clinic, in Coquitlam.</strong> Ryu Clinic practises inside Momentum Therapeutics at Unit #500 – 3056 Glen Dr, Coquitlam, BC V3B 0V1, across from Coquitlam Centre.</li>
+          <li><strong>A registered practitioner.</strong> Jiman Ryu is registered with the College of Complementary Health Professionals of BC (CCHPBC) as an R.TCM.P. and R.Ac. You can check any practitioner's registration on the <a href="https://cchpbc.ca/public/practitioner-search/" target="_blank" rel="noopener">CCHPBC registry</a>.</li>
+          <li><strong>Korean-language care.</strong> Care is available in English and Korean (<span lang="ko">한국어 진료 가능</span>).</li>
+          <li><strong>Clear fees and billing.</strong> The first visit is about 60 minutes ($140) and follow-ups about 45 minutes ($120). We direct bill most extended health plans and charge a $0 user fee for pre-approved ICBC visits. See <a href="/about/insurance-coverage/">Is my acupuncture covered?</a></li>
+          <li><strong>Real patient reviews.</strong> Read our <a href="https://www.google.com/maps/place/?q=place_id:ChIJQwnIMyx5hlQRGFXZSl1rBA4" target="_blank" rel="noopener">Google reviews</a> and <a href="/about/testimonials/">patient testimonials</a>.</li>
+        </ul>
+        <a href="/booking/" class="btn-primary">Book a first visit</a>
+      </section>
+
       <!-- Clinical Focus -->
       <section style="margin-bottom:56px;">
         <div class="section-head">

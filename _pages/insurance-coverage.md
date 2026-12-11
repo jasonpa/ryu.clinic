@@ -1,26 +1,31 @@
 ---
 layout: default
-title: "Insurance & Direct Billing for Acupuncture"
-description: "Direct billing for extended health insurance (Pacific Blue Cross, Canada Life, Manulife, Sun Life) and $0 user-fee ICBC acupuncture at Ryu Clinic, Coquitlam."
+title: "Is My Acupuncture Covered? Insurance & Direct Billing"
+description: "Check if your acupuncture is covered: ICBC ($0 user fee), extended health direct billing (Pacific Blue Cross, Canada Life, Manulife, Sun Life), family plans and year-end benefits. Ryu Clinic, Coquitlam."
 permalink: /about/insurance-coverage/
-last_modified_at: 2026-11-30
+redirect_from:
+  - /guides/extended-health-benefits-acupuncture/
+  - /guides/extended-health-benefits-acupuncture-basics/
+  - /guides/family-plan-benefits-acupuncture/
+  - /guides/year-end-benefits-health-check/
+last_modified_at: 2026-12-10
 ---
 
 <div class="page">
 
   <header class="subpage-hero">
     <p class="subpage-eyebrow">Insurance &amp; Billing</p>
-    <h1>Insurance Coverage &amp; Direct Billing for Acupuncture</h1>
-    <p class="subpage-lede">Extended health benefits direct billing and $0 user-fee ICBC claims at Ryu Clinic in Coquitlam.</p>
+    <h1>Is My Acupuncture Covered?</h1>
+    <p class="subpage-lede">ICBC, extended health benefits and family plans at Ryu Clinic in Coquitlam, with direct billing so you pay only the balance.</p>
   </header>
 
   <div class="icbc-banner">
     <div>
-      <h3>Direct billing available for ICBC ($0 user fee) and most major Canadian extended health benefit plans.</h3>
-      <p>Questions about your coverage? Call or WhatsApp 604-469-2000 before your first visit.</p>
+      <h3>If your plan covers "acupuncture" or "TCM" and you have money left before your plan year resets (often December 31), book now. We direct bill and you pay only the balance.</h3>
+      <p>Not sure what your plan covers? Send us your plan name, or call or WhatsApp 604-469-2000 before your first visit.</p>
     </div>
     <div class="cta-row">
-      <a href="https://momentum.janeapp.com/locations/glen-drive-momentum-therapeutics-health-care-clinic/book#/staff_member/139" class="btn-primary" target="_blank" rel="noopener">Book an appointment</a>
+      <a href="https://momentum.janeapp.com/locations/glen-drive-momentum-therapeutics-health-care-clinic/book#/staff_member/139" class="btn-primary" target="_blank" rel="noopener">Check my coverage and book</a>
       <a href="tel:604-469-2000" class="btn-ghost">Call 604-469-2000</a>
       <a href="https://wa.me/+16044692000" class="btn-ghost">WhatsApp</a>
     </div>
@@ -42,13 +47,28 @@ last_modified_at: 2026-11-30
     </p>
   </section>
 
+  <section id="check-coverage" style="margin-bottom:56px;">
+    <div class="section-head">
+      <p class="section-num">Check</p>
+      <h2 class="section-title">Check your coverage in three steps</h2>
+    </div>
+    <ol>
+      <li><strong>Find the right line in your plan.</strong> In your benefits booklet or insurer app, look for "Acupuncture", "Traditional Chinese Medicine (TCM)" or "Complementary/Alternative Therapies".</li>
+      <li><strong>Note your limits.</strong> Check your annual dollar limit, any per-visit maximum, the percentage covered, and how much you have already used this plan year.</li>
+      <li><strong>Check the rules.</strong> Ask whether you need a doctor's note and when your plan year resets. If you are unsure, ask your insurer or HR, or send us your plan name and we can help you read it.</li>
+    </ol>
+    <p style="font-family:var(--serif);font-size:16px;color:var(--dark-warm);margin:0;">
+      Extended health benefits are separate from BC MSP. Most plans do not roll unused amounts over to the next year.
+    </p>
+  </section>
+
   <section id="extended-health" style="margin-bottom:56px;">
     <div class="section-head">
       <p class="section-num">Extended Health</p>
       <h2 class="section-title">Extended health benefits &amp; direct billing</h2>
     </div>
     <p style="font-family:var(--serif);font-size:16px;color:var(--dark-warm);">
-      Most employer and private extended health plans in BC cover acupuncture performed by a CCHPBC-registered acupuncturist (R.Ac.). Coverage typically ranges from 70% to 100% up to an annual dollar limit per covered person (first visit $140 / 60 min, follow-up $120 / 45 min; see <a href="/about/service-hours-fees/">service hours and fees</a>). If you have a household plan, see our <a href="/guides/family-plan-benefits-acupuncture/">family plan acupuncture benefits guide</a>.
+      Most employer and private extended health plans in BC cover acupuncture performed by a CCHPBC-registered acupuncturist (R.Ac.). Coverage typically ranges from 70% to 100% up to an annual dollar limit per covered person (first visit $140 / 60 min, follow-up $120 / 45 min; see <a href="/about/service-hours-fees/">service hours and fees</a>). If you have a household plan, see <a href="#family-plans">family plans</a> below.
     </p>
     <h3 style="font-family:var(--serif);font-weight:500;font-size:20px;color:var(--near-black);margin:28px 0 12px;">Insurers we can direct bill</h3>
     <p style="font-family:var(--serif);font-size:16px;color:var(--dark-warm);">
@@ -86,6 +106,33 @@ last_modified_at: 2026-11-30
     </ul>
   </section>
 
+  <section id="family-plans" style="margin-bottom:56px;">
+    <div class="section-head">
+      <p class="section-num">Family Plans</p>
+      <h2 class="section-title">Family plans: each person usually has their own limit</h2>
+    </div>
+    <p style="font-family:var(--serif);font-size:16px;color:var(--dark-warm);">
+      On most family extended health plans, each covered person (you, your spouse, your dependent children) has their own annual acupuncture limit, tracked separately. Your household may have more coverage than you think. Dependent age rules vary by plan, so check your booklet.
+    </p>
+    <ul>
+      <li><strong>Two employer plans:</strong> If you and your spouse both have extended health coverage, your own plan is billed first and the remaining balance can usually go to your spouse's plan with our official receipt.</li>
+      <li><strong>Back-to-back visits:</strong> Family members can book back-to-back appointments on the same day to save a trip to Glen Drive.</li>
+    </ul>
+  </section>
+
+  <section id="year-end" style="margin-bottom:56px;">
+    <div class="section-head">
+      <p class="section-num">Year-End</p>
+      <h2 class="section-title">Use remaining benefits before your plan year resets</h2>
+    </div>
+    <p style="font-family:var(--serif);font-size:16px;color:var(--dark-warm);">
+      Many plans reset on January 1, and some use a different plan year. Unused amounts usually do not carry over. If you have coverage left, check how much remains for each family member in your insurer's app or portal and book before the reset date. December appointments fill quickly.
+    </p>
+    <p style="font-family:var(--serif);font-size:16px;color:var(--dark-warm);margin:0;">
+      We are open {% include hours-phrase.html format="list" %}. For the year ahead, spacing visits through the year usually works better than fitting several into December.
+    </p>
+  </section>
+
   <section id="faq" style="border-top:1px solid var(--border-soft);padding-top:40px;margin-bottom:56px;">
     <div class="section-head">
       <p class="section-num">FAQ</p>
@@ -103,6 +150,10 @@ last_modified_at: 2026-11-30
       <div class="faq-pair">
         <dt>Which extended health insurers do you direct bill?</dt>
         <dd>We direct bill Pacific Blue Cross, Canada Life, Manulife, Sun Life, Green Shield Canada, Desjardins, Industrial Alliance, and other participating TELUS Health eClaims insurers, depending on your individual policy.</dd>
+      </div>
+      <div class="faq-pair">
+        <dt>Do unused acupuncture benefits roll over to next year?</dt>
+        <dd>Usually not. Most extended health plans reset at the start of each plan year, often January 1. Check your plan's reset date and remaining balance in your insurer's app or portal.</dd>
       </div>
       <div class="faq-pair">
         <dt>Does Ryu Clinic process BC MSP claims?</dt>
@@ -142,6 +193,14 @@ last_modified_at: 2026-11-30
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "We direct bill Pacific Blue Cross, Canada Life, Manulife, Sun Life, Green Shield Canada, Desjardins, Industrial Alliance, and other participating TELUS Health eClaims insurers, depending on your individual policy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do unused acupuncture benefits roll over to next year?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually not. Most extended health plans reset at the start of each plan year, often January 1. Check your plan's reset date and remaining balance in your insurer's app or portal."
       }
     },
     {
