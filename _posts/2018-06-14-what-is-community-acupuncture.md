@@ -4,6 +4,9 @@ header:
 title: What Is Community Acupuncture?
 date: 2018-06-14 00:00:00
 tags: [Getting started]
+# Same text as the community acupuncture answers on /about/faq/; point Google at the FAQ.
+canonical_url: https://ryu.clinic/about/faq/
+sitemap: false
 ---
 
 #### Sections in this article
