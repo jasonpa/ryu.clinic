@@ -1,0 +1,16 @@
+---
+// 첫 방문 예약 안내 블록. 예전 _includes/booking.html.
+import { hoursPhrase } from "../lib/hours";
+const list = hoursPhrase("list");
+---
+<div class="booking-cta">
+    <h2>Ready to book a 60-minute first visit ($140)?</h2>
+    <p>Open {list}. You'll book on Momentum Therapeutics' booking page. Ryu Clinic practises inside Momentum.</p>
+    <div class="cta-row">
+        <a href="https://momentum.janeapp.com/locations/glen-drive-momentum-therapeutics-health-care-clinic/book#/staff_member/139"
+            class="btn-primary" target="_blank" rel="noopener">Book a 60-min first visit</a>
+        <a href="tel:604-469-2000" class="btn-ghost">Call 604-469-2000</a>
+        <a href="https://wa.me/+16044692000" class="btn-ghost">WhatsApp 604-469-2000</a>
+    </div>
+    <p class="booking-cta-meta">Unit #500 – 3056 Glen Dr, Coquitlam · {list} · 604-469-2000</p>
+</div>

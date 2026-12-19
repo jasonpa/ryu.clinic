@@ -1,0 +1,30 @@
+/*
+ * Tailwind CSS (v4) — 새로 만드는 화면에 쓰는 유틸리티.
+ *
+ * 지금 사이트의 모양은 public/assets/css/main.css (kami 디자인 시스템, 일반 CSS)가 그대로 정한다.
+ * 이전 때 화면이 바뀌지 않도록 Tailwind 의 기본 초기화(preflight)는 넣지 않았다.
+ * main.css 는 레이어 밖에 있어서 같은 요소에서는 Tailwind 유틸리티보다 우선한다.
+ * 규칙과 토큰 설명은 DESIGN.md 를 보세요.
+ */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+/* kami 토큰(main.css 의 :root 변수)을 Tailwind 이름으로 연결: bg-parchment, text-brand, font-serif ... */
+@theme inline {
+  --color-parchment: var(--parchment);
+  --color-ivory: var(--ivory);
+  --color-warm-sand: var(--warm-sand);
+  --color-brand: var(--brand);
+  --color-brand-light: var(--brand-light);
+  --color-brand-tint: var(--brand-tint);
+  --color-near-black: var(--near-black);
+  --color-dark-warm: var(--dark-warm);
+  --color-olive: var(--olive);
+  --color-stone: var(--stone);
+  --color-border: var(--border);
+  --color-border-soft: var(--border-soft);
+  --color-line: var(--line);
+  --font-serif: var(--serif);
+  --font-sans: var(--latin-ui);
+}

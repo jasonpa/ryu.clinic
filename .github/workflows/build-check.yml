@@ -1,0 +1,21 @@
+name: Build check
+
+# PR 마다 타입 검사와 빌드가 깨지지 않는지만 확인한다 (배포하지 않음).
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - run: npm run build

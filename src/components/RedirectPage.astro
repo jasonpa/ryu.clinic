@@ -1,0 +1,19 @@
+---
+// 옛 주소에 두는 이동 페이지. 예전 jekyll-redirect-from 이 만들던 HTML 과 같다.
+// (GitHub Pages 는 서버 쪽 301 을 못 하므로 canonical + meta refresh + noindex 로 옮긴다.)
+interface Props {
+  to: string;
+}
+const { to } = Astro.props;
+---
+<!DOCTYPE html>
+<html lang="en-US">
+  <meta charset="utf-8">
+  <title>Redirecting&hellip;</title>
+  <link rel="canonical" href={to}>
+  <script is:inline set:html={`location=${JSON.stringify(to)}`}></script>
+  <meta http-equiv="refresh" content={`0; url=${to}`}>
+  <meta name="robots" content="noindex">
+  <h1>Redirecting&hellip;</h1>
+  <a href={to}>Click here if you are not redirected.</a>
+</html>

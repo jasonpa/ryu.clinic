@@ -1,0 +1,47 @@
+---
+// 상단 메뉴. 한국어 페이지(lang: ko)면 한국어 메뉴, lang_alt 가 있으면 언어 전환 링크를 보인다.
+interface Props {
+  lang?: string;
+  langAlt?: string;
+}
+const { lang, langAlt } = Astro.props;
+const ko = lang === "ko";
+const t = (en: string, kr: string) => (ko ? kr : en);
+const servicesUrl = ko ? "/ko/services/" : "/services/";
+const bookingUrl = ko ? "/ko/booking/" : "/booking/";
+---
+<nav class="site-nav">
+    <a href="/" class="nav-logo">
+        Ryu Clinic
+        <span class="nav-sub">{t("Where Precision Meets Tradition", "정교함과 전통의 만남")}</span>
+    </a>
+
+    <ul class="nav-links">
+        <li><a href="/about/">{t("About", "소개")}</a></li>
+        <li><a href={servicesUrl}>{t("Services", "진료 안내")}</a></li>
+        <li><a href="/guides/">{t("Guides", "가이드")}</a></li>
+        <li><a href="/blog/">{t("Blog", "블로그")}</a></li>
+        <li><a href="/contact/">{t("Contact", "문의")}</a></li>
+        {langAlt && <li><a href={langAlt}>{t("KO", "EN")}</a></li>}
+    </ul>
+
+    <a href={bookingUrl} class="nav-cta desktop">{t("Book Online", "온라인 예약")}</a>
+
+    <button id="mobile-menu-btn" class="nav-mobile-btn" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="3" y1="6" x2="19" y2="6"/>
+            <line x1="3" y1="11" x2="19" y2="11"/>
+            <line x1="3" y1="16" x2="19" y2="16"/>
+        </svg>
+    </button>
+
+    <div id="mobile-menu" class="nav-mobile-menu" role="menu">
+        <a href="/about/">{t("About", "소개")}</a>
+        <a href={servicesUrl}>{t("Services", "진료 안내")}</a>
+        <a href="/guides/">{t("Guides", "가이드")}</a>
+        <a href="/blog/">{t("Blog", "블로그")}</a>
+        <a href="/contact/">{t("Contact", "문의")}</a>
+        {langAlt && <a href={langAlt}>{t("한국어", "English")}</a>}
+        <a href={bookingUrl} class="nav-cta">{t("Book Online", "온라인 예약")}</a>
+    </div>
+</nav>

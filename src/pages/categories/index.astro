@@ -1,0 +1,11 @@
+---
+// 예전 Minimal Mistakes 시절의 목록 페이지. 본문은 비어 있지만 주소를 지키려고 남겨 둔다.
+import ArchiveLayout from "../../layouts/ArchiveLayout.astro";
+import type { PageMeta } from "../../lib/seo";
+
+export const page: PageMeta = {
+  url: "/categories/",
+  title: "Posts by Category",
+};
+---
+<ArchiveLayout page={page} />
