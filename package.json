@@ -1,34 +1,35 @@
 {
   "name": "ryu.clinic",
-  "version": "1.0.0",
-  "description": "Website for Ryu Clinic, built with Jekyll and Tailwind CSS.",
-  "main": "index.js",
-  "directories": {
-    "doc": "doc"
+  "private": true,
+  "type": "module",
+  "version": "2.0.0",
+  "description": "Website for Ryu Clinic, built with Astro and Tailwind CSS.",
+  "engines": {
+    "node": ">=22"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "build:css": "postcss assets/css/tailwind.css -o assets/css/main.css",
-    "dev": "postcss assets/css/tailwind.css -o assets/css/main.css --watch"
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/jasonpa/ryu.clinic.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/jasonpa/ryu.clinic/issues"
+  "homepage": "https://ryu.clinic",
+  "dependencies": {
+    "@astrojs/markdown-remark": "^7.4.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.2",
+    "remark-smartypants": "^3.1.0",
+    "tailwindcss": "^4.3.5",
+    "unist-util-visit": "^5.2.0",
+    "yaml": "^2.9.1"
   },
-  "homepage": "https://github.com/jasonpa/ryu.clinic#readme",
   "devDependencies": {
-    "@tailwindcss/postcss": "^4.1.18",
-    "@tailwindcss/typography": "^0.5.19",
-    "autoprefixer": "^10.4.23",
-    "postcss": "^8.5.6",
-    "postcss-cli": "^11.0.1",
-    "tailwindcss": "^4.1.18"
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^26.6.12",
+    "typescript": "^6.0.3"
   }
 }

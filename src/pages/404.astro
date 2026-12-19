@@ -1,0 +1,13 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import type { PageMeta } from "../lib/seo";
+
+export const page: PageMeta = {
+  url: "/404.html",
+  title: "Page Not Found",
+  excerpt: "Page not found. Your pixels are in another canvas.",
+};
+---
+<BaseLayout page={page}>
+<p>Sorry, but the page you were trying to view does not exist.</p>
+</BaseLayout>

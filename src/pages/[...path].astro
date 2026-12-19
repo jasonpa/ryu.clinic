@@ -1,0 +1,108 @@
+---
+// 마크다운으로 쓴 글·가이드·고정 페이지와 옛 주소 이동 페이지를 Jekyll 시절과 같은 주소로 만든다.
+//   글:     /:categories/:slug/   (src/content/posts, 예: /news/newsletter/new-year-greetings-2025/)
+//   가이드: front matter permalink (src/content/guides, 예: /guides/office-neck-shoulder-pain/)
+//   페이지: front matter permalink (src/content/pages, 예: /about/faq/)
+//   옛 주소: src/data/redirects.mjs 의 각 주소에 이동 페이지
+// .astro 로 만든 페이지(src/pages/*.astro)가 같은 주소면 그쪽이 우선한다.
+import { getCollection, render } from "astro:content";
+import { parse } from "yaml";
+import authorsRaw from "../data/authors.yml?raw";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ArticleLayout from "../layouts/ArticleLayout.astro";
+import RedirectPage from "../components/RedirectPage.astro";
+import { redirects } from "../data/redirects.mjs";
+import { site } from "../data/site";
+import { getGuides, getPosts, guideUrl, postUrl } from "../lib/content";
+import { excerptHtml } from "../lib/markdown";
+import type { PageMeta } from "../lib/seo";
+
+export async function getStaticPaths() {
+  const trim = (url: string) => url.replace(/^\/|\/$/g, "");
+  const posts = await getPosts();
+  const guides = await getGuides();
+  const pages = await getCollection("pages");
+  return [
+    ...posts.map((entry) => ({ params: { path: trim(postUrl(entry)) }, props: { kind: "posts" as const, entry } })),
+    ...guides.map((entry) => ({ params: { path: trim(guideUrl(entry)) }, props: { kind: "guides" as const, entry } })),
+    ...pages.map((entry) => ({ params: { path: trim(entry.data.permalink) }, props: { kind: "pages" as const, entry } })),
+    ...Object.entries(redirects).map(([from, to]) => ({
+      params: { path: trim(from) || undefined },
+      props: { kind: "redirect" as const, to },
+    })),
+  ];
+}
+
+// front matter 의 author 는 src/data/authors.yml 의 키이거나 이름 그대로
+const authors = parse(authorsRaw) as Record<string, { name?: string }>;
+const authorName = (a: unknown) => (typeof a === "string" && a ? (authors[a]?.name ?? a) : undefined);
+
+const props = Astro.props;
+let page: PageMeta | undefined;
+let cover: string | undefined;
+let Content: Awaited<ReturnType<typeof render>>["Content"] | undefined;
+
+if (props.kind === "posts") {
+  const { entry } = props;
+  const d = entry.data;
+  Content = (await render(entry)).Content;
+  page = {
+    url: postUrl(entry),
+    title: d.title,
+    description: d.description,
+    excerpt: await excerptHtml(entry),
+    date: d.date,
+    last_modified_at: d.last_modified_at,
+    image: d.image,
+    canonical_url: d.canonical_url as string | undefined,
+    author: authorName(d.author),
+  };
+  cover = d.header?.overlay_image ?? d.cover ?? undefined;
+} else if (props.kind === "guides") {
+  const { entry } = props;
+  const d = entry.data;
+  Content = (await render(entry)).Content;
+  page = {
+    url: guideUrl(entry),
+    title: d.title,
+    meta_title: d.meta_title,
+    description: d.description,
+    excerpt: await excerptHtml(entry),
+    date: d.date,
+    last_modified_at: d.last_modified_at,
+    seoType: d.seo.type,
+    lang: d.lang,
+    image: d.image,
+    author: authorName(d.author),
+  };
+} else if (props.kind === "pages") {
+  const { entry } = props;
+  const d = entry.data;
+  Content = (await render(entry)).Content;
+  page = {
+    url: d.permalink,
+    title: d.title,
+    description: d.description,
+    excerpt: d.excerpt,
+    canonical_url: d.canonical_url as string | undefined,
+    lang: d.lang as string | undefined,
+  };
+}
+---
+{props.kind === "redirect" && <RedirectPage to={site.url + props.to} />}
+{props.kind === "pages" && Content && page && (
+  <BaseLayout page={page}>
+    <Content />
+  </BaseLayout>
+)}
+{(props.kind === "posts" || props.kind === "guides") && Content && page && (
+  <ArticleLayout
+    page={page}
+    kind={props.kind}
+    categories={props.kind === "posts" ? props.entry.data.categories : []}
+    tags={props.entry.data.tags}
+    cover={cover}
+  >
+    <Content />
+  </ArticleLayout>
+)}

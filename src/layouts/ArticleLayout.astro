@@ -1,0 +1,64 @@
+---
+// 블로그 글과 환자 가이드의 틀. 예전 _layouts/post.html.
+import BaseLayout from "./BaseLayout.astro";
+import { site } from "../data/site";
+import { longDate } from "../lib/dates";
+import { escapeHtml } from "../lib/markdown";
+import type { PageMeta } from "../lib/seo";
+
+interface Props {
+  page: PageMeta;
+  kind: "posts" | "guides";
+  categories?: string[];
+  tags?: string[];
+  cover?: string;
+}
+const { page, kind, categories = [], tags = [], cover } = Astro.props;
+const breadcrumb = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: `${site.url}/` },
+    kind === "guides"
+      ? { "@type": "ListItem", position: 2, name: "Guides", item: `${site.url}/guides/` }
+      : { "@type": "ListItem", position: 2, name: "Blog", item: `${site.url}/blog/` },
+    // 예전 템플릿이 제목을 HTML escape 해서 넣었으므로 그대로 맞춘다 (& → &amp;)
+    { "@type": "ListItem", position: 3, name: escapeHtml(page.title ?? ""), item: `${site.url}${page.url}` },
+  ],
+};
+---
+<BaseLayout page={page}>
+<div class="page">
+
+  <header class="subpage-hero">
+    <p class="subpage-eyebrow">
+      {categories[0]}
+      {page.date && <Fragment set:html=" &middot; " />}
+      {page.date && longDate(page.date)}
+      {page.last_modified_at && <Fragment>{page.date && <Fragment set:html=" &middot; " />}
+        Last updated {longDate(page.last_modified_at)}</Fragment>}
+    </p>
+
+    <h1>{page.title}</h1>
+
+    {cover && (
+    <figure class="subpage-cover">
+      <img src={cover} alt={page.title}>
+    </figure>
+    )}
+  </header>
+
+  <article class="prose-content">
+    <slot />
+
+    {tags.length > 0 && (
+    <div class="post-tags">
+      {tags.map((tag) => <span class="post-tag">#{tag}</span>)}
+    </div>
+    )}
+  </article>
+
+</div>
+
+<script type="application/ld+json" set:html={JSON.stringify(breadcrumb, null, 2)} />
+</BaseLayout>
