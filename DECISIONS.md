@@ -6,3 +6,4 @@
 
 ## 기록
 
+- 2026-12-22: 사이트맵에는 색인될 페이지만 둔다. 이동 페이지·noindex·다른 canonical 은 넣지 않고, PR 빌드의 `npm run check:sitemap`으로 확인한다.

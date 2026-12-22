@@ -1,6 +1,6 @@
 name: Build check
 
-# PR 마다 타입 검사와 빌드가 깨지지 않는지만 확인한다 (배포하지 않음).
+# PR 마다 타입 검사, 빌드, 사이트맵(이동·noindex 페이지가 없는지)을 확인한다 (배포하지 않음).
 on:
   pull_request:
 
@@ -19,3 +19,4 @@ jobs:
       - run: npm ci
       - run: npm run check
       - run: npm run build
+      - run: npm run check:sitemap

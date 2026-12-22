@@ -58,6 +58,7 @@ npm install
 npm run dev       # http://localhost:4321
 npm run check     # type check
 npm run build     # output in dist/
+npm run check:sitemap  # after build: every sitemap URL is an indexable page
 npm run preview   # serve dist/
 ```
 
