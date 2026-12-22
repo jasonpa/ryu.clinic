@@ -14,7 +14,9 @@ _마지막 갱신: 2026-12-22_
 
 - **사이트맵 검사**: PR 빌드에서 `npm run check:sitemap`이 사이트맵에 이동·noindex·없는 페이지가 없는지 확인합니다. 12-20 Search Console 알림 정리: [docs/search-console-sitemap-2026-12.md](docs/search-console-sitemap-2026-12.md)
 
+- **코퀴틀람 순위 회복 및 내부 링크 보강 반영 (2026-12-22)**: `/coquitlam-acupuncture/` 포괄적 로컬 클리닉 `<title>`(`Acupuncture in Coquitlam – Pain, ICBC & Herbs | Ryu Clinic`)·`description`·치료 영역 상단 재배치, 홈페이지(`/`) 및 `/services/` 본문 내부 링크 보강 배포 완료.
+
 ## 다음
 
-- Search Console 에서 사이트맵 다시 제출 (사이트 주인이 할 일, 위 문서 "할 일")
+- 배포 4~6주 후(2027년 1월 중순) Search Console에서 `acupuncture coquitlam` 순위 회복 및 `/port-moody-acupuncture/`·편두통 가이드 클릭 전환 추이 재확인
 - 증상 키워드 페이지 (목·어깨, 허리, 두통, 수면, 스트레스, 생리통, 소화, 스포츠 부상). 아직 시작 안 함. 넣는 방법은 DESIGN.md "새 화면".

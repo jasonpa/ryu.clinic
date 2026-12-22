@@ -7,9 +7,9 @@ import type { PageMeta } from "../lib/seo";
 // 옛 주소에서 이 페이지로 오는 이동은 src/data/redirects.mjs 에 있다.
 export const page: PageMeta = {
   url: "/coquitlam-acupuncture/",
-  title: "Acupuncture Coquitlam: $140, 60-Min First Visit",
-  description: "First visit in Coquitlam is 60 minutes and $140. No referral. Direct billing to most insurers. Tue & Thu 10:30am–7pm, Sat 10am–5pm. Call 604-469-2000.",
-  last_modified_at: new Date("2026-12-10")
+  title: "Acupuncture in Coquitlam – Pain, ICBC & Herbs",
+  description: "Registered acupuncture in Coquitlam (Glen Dr). Pain, $0-fee ICBC & direct billing. $140 60-min first visit. Tue & Thu 10:30am–7pm, Sat 10am–5pm.",
+  last_modified_at: new Date("2026-12-22")
 };
 ---
 <BaseLayout page={page}>
@@ -18,6 +18,7 @@ export const page: PageMeta = {
   <header class="subpage-hero">
     <p class="subpage-eyebrow">Coquitlam</p>
     <h1>Acupuncture in Coquitlam</h1>
+    <p class="subpage-lede">Registered acupuncture and custom herbal medicine on Glen Drive — for chronic pain, ICBC car accident recovery, headaches, and stress-related concerns.</p>
   </header>
 
   <div class="icbc-banner">
@@ -40,6 +41,27 @@ export const page: PageMeta = {
 
   <section style="margin-bottom:56px;">
     <div class="section-head">
+      <p class="section-num">What we treat</p>
+      <h2 class="section-title">Conditions we commonly support in Coquitlam</h2>
+    </div>
+    <p style="font-family:var(--serif);font-size:16px;color:var(--dark-warm);">
+      Ryu Clinic combines classical East Asian medicine with orthopedic assessment to provide evidence-informed acupuncture and herbal medicine. Adults in Coquitlam and the Tri-Cities commonly visit to discuss:
+    </p>
+    <ul>
+      <li><a href="/guides/chronic-pain-natural-relief/">Chronic neck, shoulder, and lower back pain</a> and <a href="/guides/office-neck-shoulder-pain/">desk-related tension</a></li>
+      <li><a href="/guides/chronic-headache-migraine-acupuncture/">Chronic headaches and migraines</a></li>
+      <li><a href="/icbc-acupuncture-coquitlam/">ICBC car accident recovery</a> and <a href="/guides/whiplash-neck-pain-headache/">whiplash-related symptoms</a></li>
+      <li><a href="/guides/active-adults-sports-pain/">Sports injuries and overuse strain</a></li>
+      <li><a href="/guides/stress-digestion-acupuncture/">Stress, sleep disruption, and digestive concerns</a></li>
+      <li><a href="/guides/tingling-hands-arms-acupuncture/">Hand and arm numbness or tingling</a> (following appropriate medical evaluation)</li>
+    </ul>
+    <p style="font-family:var(--serif);font-size:15px;color:var(--stone);margin:16px 0 0;">
+      See our full <a href="/services/">clinical services overview</a> or browse all <a href="/guides/">patient guides</a>. Acupuncture works best alongside care from your family doctor or other health providers.
+    </p>
+  </section>
+
+  <section style="margin-bottom:56px;">
+    <div class="section-head">
       <p class="section-num">First visit</p>
       <h2 class="section-title">What to expect at your first visit</h2>
     </div>
@@ -49,6 +71,20 @@ export const page: PageMeta = {
     <h3 style="font-family:var(--serif);font-weight:500;font-size:20px;color:var(--near-black);margin:28px 0 12px;">What to wear and bring</h3>
     <p style="font-family:var(--serif);font-size:16px;color:var(--dark-warm);margin:0;">
       Wear comfortable clothes that can be rolled up at the arms and legs. If you plan to use extended health insurance, bring your insurance information, a list of any medications you take, and any related imaging you already have.
+    </p>
+  </section>
+
+  <section style="margin-bottom:56px;">
+    <div class="section-head">
+      <p class="section-num">Fees &amp; insurance</p>
+      <h2 class="section-title">Fees, direct billing and ICBC</h2>
+    </div>
+    <p style="font-family:var(--serif);font-size:16px;color:var(--dark-warm);">
+      The first visit is $140 (about 60 minutes) and follow-up visits are $120 (about 45 minutes). We offer direct billing to most major private extended healthcare providers. Contact us to confirm your plan, or see our <a href="/about/insurance-coverage/">insurance coverage</a> and <a href="/about/service-hours-fees/">service hours and fees</a> pages. Please give at least 24 hours' notice to reschedule.
+    </p>
+    <h3 style="font-family:var(--serif);font-weight:500;font-size:20px;color:var(--near-black);margin:28px 0 12px;">Here after a car accident?</h3>
+    <p style="font-family:var(--serif);font-size:16px;color:var(--dark-warm);margin:0;">
+      If you have an ICBC claim, you may have 12 pre-approved acupuncture visits within 12 weeks of your crash, with no referral. We bill ICBC directly, and there is no extra fee ($0 user fee) for ICBC patients at Ryu Clinic. See <a href="/icbc-acupuncture-coquitlam/">ICBC acupuncture in Coquitlam</a>.
     </p>
   </section>
 
@@ -64,40 +100,8 @@ export const page: PageMeta = {
       Ryu Clinic practises inside Momentum Therapeutics at Unit #500 – 3056 Glen Dr, Coquitlam, BC V3B 0V1, across from Coquitlam Centre and near Lafarge Lake-Douglas SkyTrain Station. For parking, we recommend nearby Glen Park or street parking nearby.
     </p>
     <p style="font-family:var(--serif);font-size:16px;color:var(--dark-warm);margin:0;">
-      Patients also come from Port Moody, Port Coquitlam, Burnaby and Vancouver. We have one clinic, in Coquitlam.
+      Patients also visit from <a href="/port-moody-acupuncture/">Port Moody</a>, Port Coquitlam, Burnaby and Vancouver. We have one clinic, in Coquitlam.
     </p>
-  </section>
-
-  <section style="margin-bottom:56px;">
-    <div class="section-head">
-      <p class="section-num">Fees</p>
-      <h2 class="section-title">Fees and direct billing</h2>
-    </div>
-    <p style="font-family:var(--serif);font-size:16px;color:var(--dark-warm);">
-      The first visit is $140 (about 60 minutes) and follow-up visits are $120 (about 45 minutes). We offer direct billing to most major private extended healthcare providers. Contact us to confirm your plan, or see our <a href="/about/insurance-coverage/">insurance coverage</a> and <a href="/about/service-hours-fees/">service hours and fees</a> pages. Please give at least 24 hours' notice to reschedule.
-    </p>
-    <h3 style="font-family:var(--serif);font-weight:500;font-size:20px;color:var(--near-black);margin:28px 0 12px;">Here after a car accident?</h3>
-    <p style="font-family:var(--serif);font-size:16px;color:var(--dark-warm);margin:0;">
-      If you have an ICBC claim, you may have 12 pre-approved acupuncture visits within 12 weeks of your crash, with no referral. We bill ICBC directly, and there is no extra fee for ICBC patients at Ryu Clinic. See <a href="/icbc-acupuncture-coquitlam/">ICBC acupuncture in Coquitlam</a>.
-    </p>
-  </section>
-
-  <section style="margin-bottom:56px;">
-    <div class="section-head">
-      <p class="section-num">Who it's for</p>
-      <h2 class="section-title">Who this first visit is for</h2>
-    </div>
-    <p style="font-family:var(--serif);font-size:16px;color:var(--dark-warm);">
-      This first visit is for adults who are new to acupuncture, or new to this clinic. People commonly book to discuss:
-    </p>
-    <ul>
-      <li><a href="/guides/chronic-pain-natural-relief/">Chronic neck, shoulder, and lower back pain</a> and <a href="/guides/office-neck-shoulder-pain/">desk-related tension</a></li>
-      <li><a href="/guides/chronic-headache-migraine-acupuncture/">Chronic headaches and migraines</a></li>
-      <li><a href="/icbc-acupuncture-coquitlam/">ICBC car accident recovery</a> and <a href="/guides/whiplash-neck-pain-headache/">whiplash-related symptoms</a></li>
-      <li><a href="/guides/active-adults-sports-pain/">Sports injuries and overuse strain</a></li>
-      <li><a href="/guides/stress-digestion-acupuncture/">Stress, sleep disruption, and digestive concerns</a></li>
-      <li><a href="/guides/tingling-hands-arms-acupuncture/">Hand and arm numbness or tingling</a> (following appropriate medical evaluation)</li>
-    </ul>
   </section>
 
   <section style="margin-bottom:56px;">
