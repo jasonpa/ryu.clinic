@@ -1,6 +1,6 @@
 # STATUS
 
-_마지막 갱신: 2026-12-22_
+_마지막 갱신: 2026-12-23_
 
 작업을 끝낸 에이전트는 "지금"·"다음"과 날짜를 고칩니다. 결정은 [DECISIONS.md](DECISIONS.md)에 씁니다.
 
@@ -18,5 +18,6 @@ _마지막 갱신: 2026-12-22_
 
 ## 다음
 
+- Cloudflare 호스팅 이전 검토 완료, 아직 시작 안 함: [docs/cloudflare-hosting/REVIEW.md](docs/cloudflare-hosting/REVIEW.md). 계정이 GitHub Free라 비공개로 하려면 이 이전이 필요. 권장은 1월 순위 확인 뒤 Workers + Static Assets로 이전, 저장소 비공개는 맨 마지막.
 - 배포 4~6주 후(2027년 1월 중순) Search Console에서 `acupuncture coquitlam` 순위 회복 및 `/port-moody-acupuncture/`·편두통 가이드 클릭 전환 추이 재확인
 - 증상 키워드 페이지 (목·어깨, 허리, 두통, 수면, 스트레스, 생리통, 소화, 스포츠 부상). 아직 시작 안 함. 넣는 방법은 DESIGN.md "새 화면".
